@@ -1,0 +1,12 @@
+[2026-05-19 11:42:33] ERROR CLIENTE: Error validando cliente
+[2026-05-19 11:42:33] ERROR SERVICIO: El precio base del servicio debe ser mayor a cero
+[2026-05-19 11:42:33] Reserva confirmada para Victor Zea
+[2026-05-19 11:42:33] ERROR RESERVA: La duración debe ser mayor a cero
+[2026-05-19 11:42:33] ERROR RESERVA: La reserva debe tener un cliente
+[2026-05-19 11:42:33] Reserva cancelada para Victor Zea
+[2026-05-19 12:58:25] ERROR CLIENTE: Error validando cliente
+[2026-05-19 12:58:25] ERROR SERVICIO: El precio base del servicio debe ser mayor a cero
+[2026-05-19 12:58:25] Reserva confirmada para Victor Zea
+[2026-05-19 12:58:25] ERROR RESERVA: La duración debe ser mayor a cero
+[2026-05-19 12:58:25] ERROR RESERVA: La reserva debe tener un cliente
+[2026-05-19 12:58:25] Reserva cancelada para Victor Zea
